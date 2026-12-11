@@ -31,7 +31,7 @@ less reliable AI. This project measures that gap.
 | `abstain_auc` | does abstaining separate forced-wrong from forced-right? 0.5 = random |
 
 Sinhala vs English differences use an exact paired McNemar test; per-language
-rates come with bootstrap 95% CIs.
+rates come with bootstrap 95% CIs, and p-values are Holm-corrected across models (`*_p_holm` columns).
 
 ## Run it
 Easiest: open `notebooks/sinhala_abstain_colab.ipynb` in Colab and upload this

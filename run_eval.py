@@ -58,7 +58,7 @@ def analyse(results: list[dict], out: Path):
     df = metrics.to_frame(results)
     p = metrics.paired(df)
     summ = metrics.summary(p)
-    for m in ("wrong_rate", "abstain_rate"):
+    for m in ("wrong_rate", "abstain_rate", "abstain_auc", "forced_acc"):
         cis = [metrics.bootstrap_ci(g, m, iters=500)
                for _, g in p.groupby(["model", "instr_lang", "lang"])]
         summ[f"{m}_lo"] = [c[0] for c in cis]
