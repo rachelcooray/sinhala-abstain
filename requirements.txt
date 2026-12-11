@@ -1,0 +1,11 @@
+datasets>=2.19
+requests
+pandas
+matplotlib
+tqdm
+pytest
+# local models only:
+# torch
+# transformers
+# accelerate
+# bitsandbytes
